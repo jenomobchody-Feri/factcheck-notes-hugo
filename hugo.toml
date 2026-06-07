@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Fact-Check Image Desk"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Our desk's working notes and tools for tracing recycled photos."
